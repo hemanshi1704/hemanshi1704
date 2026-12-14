@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Hemanshi Agrawal 👋
 
-<!--
-**hemanshi1704/hemanshi1704** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+I'm a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-Here are some ideas to get you started:
+- 🎓 B.Tech CSE (AI & ML), 2027
+- 💻 Interested in Software Development and Backend Engineering
+- 🌱 Currently learning Docker and strengthening my development skills
+- 🚀 Building AI-powered and backend applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Languages:** Java, Python, C++, JavaScript, SQL
+- **Backend:** Spring Boot, FastAPI, Django
+- **Frontend:** React, HTML, CSS
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Docker
+
+### Featured Projects
+
+- **AI Interview Simulator:** AI-powered interview preparation and evaluation platform.
+- **QueueLess:** Virtual queue management system using Java and Spring Boot.
+- **ML Microservice:** Machine learning-based stock market signal platform.
+- **Algorithmic Trading Backtester:** Python-based historical trading strategy backtesting.
+
+### Connect With Me
+
+- [LinkedIn](https://linkedin.com/in/hemanshiag)
+- [GitHub](https://github.com/hemanshi1704)
