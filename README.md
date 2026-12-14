@@ -1,6 +1,6 @@
 # Hi, I'm Hemanshi Agrawal 👋
 
-💻 **Software Developer \| Backend Developer \| AI/ML Enthusiast**
+💻 **Software Engineer \| Backend Developer \| AI/ML Enthusiast**
 
 B.Tech CSE (AI/ML) student at JECRC University (2023--2027). I enjoy
 building backend systems, full-stack applications, and AI-powered
